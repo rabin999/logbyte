@@ -1,0 +1,16 @@
+[package]
+name        = "logbyte"
+version     = "0.1.0"
+edition     = "2021"
+description = "Log Bytecode Format — morpheme-aware searchable binary log encoding"
+
+[[bin]]
+name = "logbyte"
+path = "src/main.rs"
+
+[[bin]]
+name = "benchmark"
+path = "src/bin/benchmark.rs"
+
+[dependencies]
+rust-stemmers = "1.2"

@@ -1,0 +1,4 @@
+/target
+/data/**/*.lbf
+/data/**/*.log
+/log_data/*.gz

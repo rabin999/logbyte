@@ -1,0 +1,55 @@
+LogByte Benchmark Results
+Generated: unix timestamp 1778500194
+═══════════════════════════════════════════════════════════
+
+SUMMARY TABLE
+Dataset       Scale     Raw (KB)     LBF (KB)    Ratio  Encode(ms)  Decode(ms)  Search(μs)   Mem Δ (KB)       Logs/sec
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+bgl           1,000          115           78    1.47x          89          26          24          276         11,235
+bgl         100,000       10,010        7,003    1.43x        6430           4          24         6464         15,552
+bgl        1,000,000      107,066       71,451    1.50x       69112          46          10        51724         14,469
+
+DETAILED RESULTS
+═══════════════════════════════════════════════════════════
+
+Dataset        : bgl
+Scale          : 1,000 logs
+Raw size       : 115 KB  (118,000 bytes)
+LBF size       : 78 KB  (80,005 bytes)
+Compression    : 1.47x smaller
+Encode time    : 89 ms  (11,235 logs/sec)
+Decode time    : 26 ms
+Search time    : 24 μs
+Memory before  : 3,008 KB
+Memory after   : 3,284 KB
+Memory delta   : 276 KB
+
+───────────────────────────────────────────────────────────
+
+Dataset        : bgl
+Scale          : 100,000 logs
+Raw size       : 10,010 KB  (10,250,973 bytes)
+LBF size       : 7,003 KB  (7,171,527 bytes)
+Compression    : 1.43x smaller
+Encode time    : 6430 ms  (15,552 logs/sec)
+Decode time    : 4 ms
+Search time    : 24 μs
+Memory before  : 20,140 KB
+Memory after   : 26,604 KB
+Memory delta   : 6,464 KB
+
+───────────────────────────────────────────────────────────
+
+Dataset        : bgl
+Scale          : 1,000,000 logs
+Raw size       : 107,066 KB  (109,636,084 bytes)
+LBF size       : 71,451 KB  (73,166,836 bytes)
+Compression    : 1.50x smaller
+Encode time    : 69112 ms  (14,469 logs/sec)
+Decode time    : 46 ms
+Search time    : 10 μs
+Memory before  : 181,868 KB
+Memory after   : 233,592 KB
+Memory delta   : 51,724 KB
+
+───────────────────────────────────────────────────────────
